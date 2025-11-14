@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion du stock</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <h2 class="text-center mb-4">Gestion du stock</h2>
+
+    <div class="card p-4 shadow mb-5">
+
+        <h4 class="mb-3">Ajouter un livre à une bibliothèque</h4>
+
+        <form id="formStock" class="row g-3">
+
+            <div class="col-md-6">
+                <label class="form-label">Bibliothèque</label>
+                <select id="id_bibliotheque" class="form-select"></select>
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label">Livre</label>
+                <select id="code_isbn" class="form-select"></select>
+            </div>
+
+            <div class="col-12">
+                <button class="btn btn-primary w-100" type="submit">Ajouter au stock</button>
+            </div>
+
+        </form>
+
+    </div>
+
+    <div class="card p-4 shadow">
+
+        <h4 class="mb-3">Stock par bibliothèque</h4>
+
+        <table class="table table-bordered" id="tableStock">
+            <thead>
+                <tr>
+                    <th>Bibliothèque</th>
+                    <th>Livre</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+
+    </div>
+
+</div>
+
+<script src="../js/api.js"></script>
+<script src="../js/stock.js"></script>
+
+</body>
+</html>
